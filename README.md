@@ -1,4 +1,4 @@
-# Chris Frye
+# Chris F
 
 Independent developer building practical software for industrial processes, developer tooling, and AI-assisted workflows.
 
